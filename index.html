@@ -67,6 +67,28 @@ main.toc-hidden{grid-template-columns:58px minmax(0,1fr);gap:14px}
  .prompt,.schedule,#firebase-manual,#firebase-verify,#publish-manual{scroll-margin-top:82px}
 }
 @media(prefers-reduced-motion:reduce){.toc-grip::after{transition:none}}
+
+/* Firebase step-by-step guide */
+#firebase-manual,#firebase-verify{scroll-margin-top:24px}
+.fb-guide{display:grid;gap:18px;margin:20px 0}
+.fb-step{border:1px solid #dce3ef;border-radius:9px;padding:18px 20px;background:#fff;min-width:0}
+.fb-step h4{display:flex;align-items:center;gap:10px;margin:0 0 8px;color:#202b46;font-size:1.14rem;line-height:1.45}
+.fb-num{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:34px;background:#eaf0ff;color:#2358a9;border-radius:5px;font-weight:800;font-variant-numeric:tabular-nums;font-size:.95rem;flex-shrink:0}
+.fb-purpose{color:#52627b;margin:5px 0 13px;font-size:.95rem}
+.fb-step ol{padding-left:1.55em;margin:12px 0 14px}
+.fb-step ol li{padding-left:.16em;margin:.6em 0;line-height:1.7;overflow-wrap:anywhere}
+.fb-step ol li::marker{color:#2358a9;font-weight:700}
+.fb-step a,.fb-sources a{text-decoration:underline;text-underline-offset:3px}
+.fb-path{margin:12px 0;padding:10px 13px;background:#eef3fb;border-radius:6px;color:#243c65;line-height:1.6;overflow-wrap:anywhere;font-size:.95rem}
+.fb-check{padding:11px 13px;margin-top:14px;background:#eaf6ed;border-left:3px solid #34a853;color:#19482b;border-radius:4px;font-size:.94rem}
+.fb-warning{padding:11px 13px;margin:12px 0;background:#fff5df;border-left:3px solid #e8a822;color:#624515;border-radius:4px;font-size:.94rem}
+.fb-example-grid{display:grid;gap:8px;grid-template-columns:1fr;background:#f1f4fb;border:1px solid #dce3ef;border-radius:6px;padding:12px 14px}
+.fb-example-grid code,.fb-step code{overflow-wrap:anywhere;font-size:.92em;color:#233b6c}
+.fb-example{font-family:ui-monospace,Consolas,monospace;font-size:.92rem;white-space:pre-wrap;word-break:break-word}
+.fb-next{padding:14px 16px;background:#eef3fb;border-left:3px solid #4285f4;border-radius:6px;color:#253d64}
+.fb-next p{margin:6px 0 0}.fb-sources{font-size:.9rem;color:#52627b;line-height:1.9}
+.fb-trouble{margin:12px 0 0}.fb-trouble dt{font-weight:700;color:#263e64;overflow-wrap:anywhere;margin-top:13px}.fb-trouble dd{margin:4px 0 12px;color:#38485e}
+@media(max-width:780px){.fb-step{padding:14px 12px}.fb-step h4{font-size:1.04rem}.fb-guide{gap:12px}.fb-step ol{padding-left:1.3em}.fb-num{min-width:30px;height:30px}#firebase-manual,#firebase-verify{padding-left:14px;padding-right:14px}}
 </style></head><body><header><div class="fireworks" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="brand">GDG on Campus STUST</div><h1>Vibe Coding工作坊-<br>創建你的跨年個人網站</h1><p class="event-meta">2026/12/30 ・ 17:00–20:00 ・ 2027 跨年工作坊</p><p>從個人網站出發，延伸五個跨年互動小物。每次將完整提示詞一次貼入同一個 Google AI Studio 專案，完成檢查後再繼續。</p><div class="hero-links"><a href="https://aistudio.google.com/" target="_blank" rel="noopener">開啟 Google AI Studio</a><a href="https://0315huifeng.github.io/newyear-2027/" target="_blank" rel="noopener">跨年範例網站</a><a href="https://web.gdg-stust.workers.dev/" target="_blank" rel="noopener">GDG STUST</a><a href="https://web.gdg-stust.workers.dev/vote" target="_blank" rel="noopener">作品投票</a></div></header><main><div class="toc-shell"><aside class="sidebar" aria-labelledby="tocTitle"><div class="toc-head"><h2 id="tocTitle">教材目錄</h2><button type="button" class="toc-toggle" id="tocToggle" aria-controls="tocContent" aria-expanded="true" aria-label="隱藏教材目錄" title="隱藏教材目錄"><span class="toc-icon" id="tocIcon" aria-hidden="true">‹</span><span id="tocLabel">隱藏</span></button></div><div id="tocContent"><p class="toc-size-help">拖曳右側分隔線調整寬度</p><label for="search">搜尋提示詞</label><input id="search" type="search" placeholder="例如：明信片、GitHub"><div class="progress"><span id="bar"></span></div><p id="progressText" aria-live="polite"></p><nav><ul class="route-nav"><li><a href="#route">課程路線（17:00–20:00）</a></li></ul><strong>個人網站</strong><ul><li><a href="#pA">提示詞 A｜建立網站初版</a></li><li><a href="#pB">提示詞 B｜換成自己的內容</a></li><li><a href="#pC">提示詞 C｜調整配色與留白</a></li><li><a href="#pD">提示詞 D｜加入可來回切換的深色模式</a></li><li><a href="#pE">提示詞 E｜回報並修正一個問題</a></li></ul><strong>跨年主題</strong><ul><li><a href="#newyear-prep">提示詞 F｜換上跨年夜空</a></li><li><a href="#newyear-1">提示詞 G｜全球時區倒數地圖</a></li><li><a href="#newyear-2">提示詞 H｜抽籤</a></li><li><a href="#newyear-3">提示詞 I｜明信片工作坊</a></li><li><a href="#newyear-4">提示詞 J｜留言新年許願星</a></li><li><a href="#newyear-5">提示詞 K｜跨年倒數日曆</a></li></ul><strong>Firebase 資料庫</strong><ul><li><a href="#firebase-ai">提示詞 L｜AI 協助建立 Firebase</a></li><li><a href="#firebase-manual">手動設定 1–7</a></li><li><a href="#firebase-connect">提示詞 M｜手動設定後串接</a></li><li><a href="#firebase-verify">手動設定 8：驗收</a></li></ul><strong>公開部署</strong><ul><li><a href="#publish">提示詞 N｜整理 GitHub Pages 靜態檔案</a></li><li><a href="#publish-manual">GitHub Pages 手動上傳教學</a></li><li><a href="#update">提示詞 O｜發布後更新與驗收</a></li></ul></nav><div class="tools"><button type="button" id="openAll">展開全部</button><button type="button" id="closeAll">收合全部</button><button type="button" id="reset">重設進度</button></div></div></aside><div class="toc-grip" id="tocGrip" role="separator" aria-orientation="vertical" tabindex="0" aria-label="調整教材目錄寬度" aria-controls="tocContent" aria-valuemin="210" aria-valuemax="420" aria-valuenow="275" title="拖曳調整寬度；方向鍵調整，雙擊恢復預設"></div></div><article><section class="intro"><h2>開始之前</h2><ol><li>準備 Google AI Studio 與已驗證 Email 的 GitHub 帳號。</li><li>先完成提示詞 A–E 的個人網站，再貼 F 換上跨年夜空、完成 J 的許願星，並從 G、H、I、K 依時間挑選其他小物。接著依提示詞 L 或手動教學搭配 M 完成 Firebase 設定與串接。</li><li>每次都在同一個專案對話中貼一段，檢查通過後才繼續。若出錯使用提示詞 E。</li><li>［ ］或【 】內自行填寫，沒有資料先填「待補」。不要貼電話、地址、學號、密碼或私密金鑰。</li><li>每段完成先保存能用的版本。最後把正式靜態檔案部署到 GitHub Pages。</li></ol><p>50 分鐘的跨年實作中，優先完成 F、J，再進行 Firebase L–M，讓許願星支援跨裝置同步。其他跨年小物依實作進度安排。倒數日曆 K 保留 localStorage。完成資料庫測試後再發布網站。</p></section><section class="intro schedule" id="route" aria-labelledby="route-title"><h2 id="route-title">課程路線</h2><p class="schedule-sub">17:00–20:00，共 180 分鐘</p><table class="schedule-table"><thead><tr><th scope="col">活動時間</th><th scope="col">課程階段</th><th scope="col">時長</th></tr></thead><tbody><tr><th scope="row">17:00–17:20</th><td><strong>簡單介紹</strong><span>認識 GDG、Vibe Coding 與工具</span></td><td>20 分鐘</td></tr><tr><th scope="row">17:20–18:10</th><td><strong>個人網站實作</strong><span>建立初版、個人化、測試與備份</span></td><td>50 分鐘</td></tr><tr><th scope="row">18:10–18:20</th><td><strong>個人網站分享</strong><span>展示初版，交流設計與修改</span></td><td>10 分鐘</td></tr><tr><th scope="row">18:20–19:10</th><td><strong>跨年主題實作</strong><span>跨年小物與 Firebase 實作</span></td><td>50 分鐘</td></tr><tr><th scope="row">19:10–19:20</th><td><strong>跨年作品分享</strong><span>操作互動小物，交流成果</span></td><td>10 分鐘</td></tr><tr><th scope="row">19:20–19:40</th><td><strong>GitHub Pages</strong><span>部署網站並取得公開網址</span></td><td>20 分鐘</td></tr><tr><th scope="row">19:40–20:00</th><td><strong>作品評選與投票</strong><span>檢查公開網址，參與作品投票</span></td><td>20 分鐘</td></tr></tbody></table></section><section class="prompt-group personal"><h2 class="section-title">個人網站</h2><section class="prompt" id="pA" data-search="提示詞 A｜建立網站初版 先用範例人物「小清」做出第一個看得見的網站，也可以直接換成自己的內容。"><details open><summary class="prompt-head"><div><h3>提示詞 A｜建立網站初版</h3><p>先用範例人物「小清」做出第一個看得見的網站，也可以直接換成自己的內容。</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-pA">請建立繁體中文的單頁個人網站，給 GDGoC 社群夥伴看。
 範例人物是小清，資工系學生，希望找夥伴一起做專案。
 介紹：喜歡把課堂學到的程式做成小工具。
@@ -300,14 +322,74 @@ main.toc-hidden{grid-template-columns:58px minmax(0,1fr);gap:14px}
 - 保留星空動畫與原本操作，加入同步、登入／登出、錯誤及載入狀態；若雲端未連線，明確顯示本機模式，不假裝同步成功。
 
 請提供 Firestore 規則及設定結果，測試登入、送出、重新整理、刪除、不同裝置同步及未授權寫入。
-不要把服務帳戶私鑰、Gemini API 金鑰或密碼放到公開程式碼，並提醒我公開留言需留意濫用與用量。</pre><div class="actions"><button type="button" class="copy" data-copy="firebase-ai">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="firebase-ai"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>Firestore、Google 登入、安全規則已設定；若尚未實際連線，改走手動教學並使用 M。</div></div></details></section><div class="intro" id="firebase-manual"><h3>Firebase 手動設定 1–7（簡報 59–65 頁）</h3><p>若提示詞 L 已完成真實設定，只需核對下列項目；若 AI 無法建立，就按照這些步驟設定後貼 M。請使用自己的工作坊專案，不要覆寫其他專案已有的規則。</p><ol class="gh-steps">
-<li><strong>建立專案：</strong>前往 <a href="https://console.firebase.google.com/" target="_blank" rel="noopener">Firebase Console</a>，用 Google 帳號登入，選 Create a project／Add project，命名 portfolio-2027（可自訂）。Google Analytics 或 Gemini 協助非本課必要，可略過；不要擅自啟用付費方案。完成後確認 Project overview 是自己的專案。</li>
-<li><strong>建立 Firestore：</strong>左欄 Databases &amp; Storage（或 Build）選 Firestore → Create database。如果要求版本選 Standard edition；Database ID 留 (default)，選鄰近地區，選 Production mode 後 Create。預設不開放客戶端讀寫，等第 7 步設定規則。</li>
-<li><strong>註冊 Web App：</strong>回 Project overview，點 Web 圖示（&lt;/&gt;），nickname 填 portfolio-web，無需 Firebase Hosting，點 Register app。</li>
-<li><strong>取得網頁設定：</strong>齒輪 Project settings → General → Your apps → Web App → SDK setup and configuration → Config，複製自己的整個 firebaseConfig，保留到本機。官方示例值不能直接使用。只提供 Web SDK 的設定，不分享服務帳戶私鑰或 Gemini 金鑰。</li>
-<li><strong>啟用 Google 登入：</strong>Authentication → Get started → Sign-in method → Google → Enable；如果要求則選 Project support email，Save，確認 provider 顯示 enabled。</li>
-<li><strong>授權網域：</strong>Authentication → Settings → Authorized domains → Add domain；加入自己的 GitHub Pages 主機名稱，例如 username.github.io（不要包含 https:// 或 /portfolio-2027/）。若預覽網域或 localhost 需要測試登入，再加入實際主機名稱。</li>
-<li><strong>安全規則：</strong>Firestore → Rules，複製以下完整規則，貼入編輯器後 Publish。規則只允許公開 wishes 讀取，登入者建立、刪除自己的文件，禁止修改及未授權寫入；其他集合預設拒絕。不含私人資料。</li></ol><div class="prompt-label">工作坊專用 Firestore 安全規則</div><pre class="prompt-code" id="code-firebase-rules">rules_version = '2';
+不要把服務帳戶私鑰、Gemini API 金鑰或密碼放到公開程式碼，並提醒我公開留言需留意濫用與用量。</pre><div class="actions"><button type="button" class="copy" data-copy="firebase-ai">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="firebase-ai"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>Firestore、Google 登入、安全規則已設定；若尚未實際連線，改走手動教學並使用 M。</div></div></details></section><div class="intro" id="firebase-manual"><h3>Firebase 手動設定 1–7（簡報 59–65 頁）</h3>
+<p>接下來我們要讓「新年許願星」真正儲存在網路上，不同裝置也能看到同一份願望。若提示詞 L 已完成設定，可直接逐項核對；若還沒完成，請按照以下順序操作。整個流程都在你自己的 Firebase 工作坊專案中進行。</p>
+<div class="fb-path"><strong>開始前：</strong>準備 Google 帳號及已完成提示詞 J 的個人網站。先不要關閉 Google AI Studio，另外開啟 Firebase Console 分頁。</div>
+<div class="fb-guide">
+<section class="fb-step"><h4><span class="fb-num">01</span> 建立 Firebase 專案</h4><p class="fb-purpose">先建立一個專案，讓資料庫和登入功能集中在同一個地方。</p><ol>
+<li>開啟 <a href="https://console.firebase.google.com/" target="_blank" rel="noopener">Firebase Console（Firebase 控制台）</a>，登入自己的 Google 帳號。</li>
+<li>在專案列表點擊 <strong>Create a project（建立專案）</strong> 或 <strong>Add project（新增專案）</strong>。</li>
+<li>在 <strong>Project name（專案名稱）</strong> 欄位輸入 <code>portfolio-2027</code>，也可以自訂名稱；如有條款，閱讀後自行確認，再點 <strong>Continue（繼續）</strong>。</li>
+<li>若畫面詢問是否啟用 Gemini 或 Google Analytics，本次工作坊不需要，可以先不啟用。</li>
+<li>點擊 <strong>Create project（建立專案）</strong>，等待建立完成，再按 <strong>Continue（繼續）</strong> 進入專案。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：畫面出現 Project overview（專案總覽），上方顯示你新建的專案名稱。使用 Spark 免費方案即可；不要開啟付費方案或綁定帳單。</div></section>
+<section class="fb-step"><h4><span class="fb-num">02</span> 建立 Cloud Firestore 資料庫</h4><p class="fb-purpose">Firestore 是真正存放許願星資料的地方。</p><div class="fb-path">左側選單 → Databases &amp; Storage（資料庫和儲存空間）或 Build（建構）→ Firestore / Firestore Database</div><ol>
+<li>在左側選單找到 <strong>Firestore</strong>（不要選 Realtime Database）。</li>
+<li>點擊 <strong>Create database（建立資料庫）</strong>。</li>
+<li>若出現版本選擇，選 <strong>Standard edition（標準版）</strong>，再點 Next（下一步）。</li>
+<li>Database ID（資料庫 ID）保留為 <code>(default)</code>；Location（位置）選擇靠近使用者的可用地區，例如亞洲地區。確認後點 Next；位置建立後通常無法直接變更。</li>
+<li>在安全模式選擇 <strong>Start in production mode（以正式模式啟動）</strong>。這樣不會先開放所有人讀寫，等第 7 步再設定專用權限。</li>
+<li>點擊 <strong>Create（建立）</strong>，等待完成。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：Firestore 畫面出現 Data（資料）與 Rules（規則）頁籤；現在沒有資料是正常的。先不要手動新增集合或文件，稍後網站會自動建立。</div></section>
+<section class="fb-step"><h4><span class="fb-num">03</span> 註冊 Web App（網頁應用程式）</h4><p class="fb-purpose">將你的個人網站登記到 Firebase 專案，取得專屬連線設定。</p><ol>
+<li>點擊左側上方的 <strong>Project overview（專案總覽）</strong>。</li>
+<li>在新增應用程式的位置點擊網頁圖示 <code>&lt;/&gt;</code>（Web）。如果已有其他應用程式，先點 <strong>Add app（新增應用程式）</strong>，再選 Web。</li>
+<li>在 <strong>App nickname（應用程式暱稱）</strong> 輸入 <code>portfolio-web</code>（可自訂）。</li>
+<li><strong>Also set up Firebase Hosting</strong> 不必勾選，因為課程稍後使用 GitHub Pages 發布。</li>
+<li>點擊 <strong>Register app（註冊應用程式）</strong>。</li>
+<li>出現 SDK 設定畫面後，先保留這個分頁；下一步會複製設定。不需要在 Firebase Console 安裝 npm 套件。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：看到 SDK 設定畫面，或在專案總覽看到剛註冊的 Web App。</div></section>
+<section class="fb-step"><h4><span class="fb-num">04</span> 複製自己的 firebaseConfig</h4><p class="fb-purpose">這組設定就像網站連到自己的 Firebase 專案的地址；稍後要貼給 AI。</p><ol>
+<li>若仍在剛才的 SDK 設定畫面，找到 <code>const firebaseConfig = { ... }</code> 即可。若已關閉，從左側 Project overview 附近的齒輪進入 <strong>Project settings（專案設定）</strong>。</li>
+<li>切換到 <strong>General（一般）</strong> 頁籤，往下滑到 <strong>Your apps（你的應用程式）</strong>。</li>
+<li>選擇剛才建立的 Web App（例如 portfolio-web），找到 <strong>SDK setup and configuration（SDK 設定與配置）</strong>，選 <strong>Config</strong>（若有此選項）。</li>
+<li>從 <code>const firebaseConfig = {</code> 開始，到最後的 <code>};</code> 結束，複製完整設定，先存到記事本。不要複製教材的示範值。</li>
+</ol><p><strong>你要找的內容大致如下（僅為示意，不能直接使用）：</strong></p><pre class="prompt-code fb-example">const firebaseConfig = {
+  apiKey: "你自己的 Web API key",
+  authDomain: "你的專案.firebaseapp.com",
+  projectId: "你的專案 ID",
+  storageBucket: "你的儲存空間",
+  messagingSenderId: "你的傳送者 ID",
+  appId: "你的 App ID"
+};</pre>
+<div class="fb-check"><strong>完成確認</strong>：你已在記事本保存完整 firebaseConfig，且 projectId 對應自己的專案。Web SDK 設定可以交給 AI；不要提供服務帳戶私鑰、Gemini API 金鑰或 Google 密碼。</div></section>
+<section class="fb-step"><h4><span class="fb-num">05</span> 啟用 Google 登入</h4><p class="fb-purpose">讓許願星辨識不同訪客，只有登入的人能新增願望。</p><div class="fb-path">左側選單 → Security（安全性）、Databases &amp; Storage 或 Build（建構）→ Authentication（身分驗證）</div><ol>
+<li>回到 Firebase Console，確認目前是你的工作坊專案。</li>
+<li>在左側選單找到 <strong>Authentication（身分驗證）</strong>，點進去。</li>
+<li>第一次使用時，點擊 <strong>Get started（開始使用）</strong>。</li>
+<li>進入上方的 <strong>Sign-in method（登入方式）</strong> 頁籤。</li>
+<li>點擊 <strong>Add new provider（新增供應商）</strong>，選擇 <strong>Google</strong>；若第一次設定已直接列出各種登入方式，直接選 Google 即可。</li>
+<li>將 <strong>Enable（啟用）</strong> 開關打開。</li>
+<li>如畫面要求填寫 Project public-facing name（公開顯示名稱），可使用你的網站名稱。在 <strong>Project support email（專案支援電子郵件）</strong> 下拉選單選擇自己的 Google 電子郵件。</li>
+<li>點擊 <strong>Save（儲存）</strong>。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：回到 Sign-in method，Google 的狀態顯示 Enabled（已啟用）。<a href="https://firebase.google.com/docs/auth/web/google-signin" target="_blank" rel="noopener">官方 Google 登入教學</a></div></section>
+<section class="fb-step"><h4><span class="fb-num">06</span> 新增網站授權網域</h4><p class="fb-purpose">讓 Google 登入允許從你的網站發起；否則網站可能出現 auth/unauthorized-domain 錯誤。</p><div class="fb-path">Authentication → Settings（設定）→ Authorized domains（已授權的網域）</div><ol>
+<li>留在 Authentication 頁面，切換到上方的 <strong>Settings（設定）</strong>。</li>
+<li>找到 <strong>Authorized domains（已授權的網域）</strong>。</li>
+<li>點擊 <strong>Add domain（新增網域）</strong>。</li>
+<li>輸入自己的 GitHub Pages 主機名稱。即使還沒發布，只要已知道 GitHub 使用者名稱就可以先加入。</li>
+<li>點擊 <strong>Add（新增）</strong>，確認網域出現在清單中。</li>
+<li>若 AI Studio 預覽時出現未授權網域錯誤，先確認預覽實際使用的主機名稱。只加入自己確認且用於測試的網域；若預覽為共用網域或無法完成登入，請等正式網址上線，在自己的 GitHub Pages 重新測試。請勿隨意新增不受信任的網域。</li>
+</ol><div class="fb-example-grid"><div><strong>假設你的正式網址</strong><br><code>https://username.github.io/portfolio-2027/</code></div><div><strong>要輸入的網域</strong><br><code>username.github.io</code></div></div><p>把 username 換成自己的 GitHub 使用者名稱。不要輸入 <code>https://</code>、斜線或儲存庫名稱。</p><div class="fb-check"><strong>完成確認</strong>：Authorized domains 清單中有自己的 GitHub Pages 主機名稱。</div></section>
+<section class="fb-step"><h4><span class="fb-num">07</span> 設定 Firestore 安全規則</h4><p class="fb-purpose">規定誰可以觀看、寫入及刪除許願星，避免資料庫被任意修改。</p><div class="fb-path">左側選單 → Firestore → Rules（規則）</div><ol>
+<li>回到 Firestore（不是 Authentication），切換到上方 <strong>Rules（規則）</strong> 頁籤。</li>
+<li>確認選到工作坊專案的 <code>(default)</code> 資料庫。</li>
+<li>點下方的 <strong>複製完整規則</strong> 按鈕。</li>
+<li>在新建立的工作坊資料庫規則編輯器內，選取全部既有內容並貼上複製的規則。</li>
+<li>在規則編輯器上方點擊 <strong>Publish（發布）</strong>，確認沒有報錯並等待規則生效。</li>
+</ol>
+<div class="fb-warning"><strong>請注意：</strong>只在新建的工作坊專案中完整替換規則。如果是已有其他資料的專案，先保留原規則，請 AI 協助整合。不要使用允許所有人讀寫的規則。本課的 wishes 內容會對訪客公開，切勿填入私人資料。</div>
+<div class="prompt-label">工作坊專用 Firestore 安全規則</div><pre class="prompt-code" id="code-firebase-rules">rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     match /wishes/{uid} {
@@ -325,7 +407,11 @@ service cloud.firestore {
       allow update: if false;
     }
   }
-}</pre><div class="actions"><button class="copy" type="button" data-copy="firebase-rules">複製完整規則</button></div><p>請使用新建的工作坊專案；若是既有專案，請 AI 協助整合，不要直接覆蓋其他集合合法規則。公開留言應防範垃圾訊息與濫用，留意 Firebase 用量及安全規則；可使用 App Check 強化保護。</p><p><a href="https://firebase.google.com/docs/web/setup" target="_blank" rel="noopener">Firebase 官方 Web 設定</a> · <a href="https://firebase.google.com/docs/firestore/quickstart" target="_blank" rel="noopener">Firestore 官方快速入門</a> · <a href="https://firebase.google.com/docs/auth/web/google-signin" target="_blank" rel="noopener">Google 登入</a> · <a href="https://firebase.google.com/docs/firestore/security/get-started" target="_blank" rel="noopener">安全規則</a> · <a href="https://firebase.google.com/codelabs/firebase-get-to-know-web" target="_blank" rel="noopener">官方圖文實作教學</a></p></div><section class="prompt" id="firebase-connect" data-search="提示詞 M｜手動設定後交給 AI 串接 將手動取得的 firebaseConfig 貼給 AI，讓它在原專案串接資料庫。"><details open><summary class="prompt-head"><div><h3>提示詞 M｜手動設定後交給 AI 串接</h3><p>將手動取得的 firebaseConfig 貼給 AI，讓它在原專案串接資料庫。</p><p class="prompt-meta">簡報 66 頁・手動路線</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-firebase-connect">我已依手動教學建立 Firebase 專案、Firestore、Google Authentication，並準備好網頁設定 firebaseConfig。
+}</pre><div class="actions"><button class="copy" type="button" data-copy="firebase-rules">複製完整規則</button></div>
+<div class="fb-check"><strong>完成確認</strong>：規則成功發布。公開訪客可讀取 wishes；已登入者只能新增及刪除自己的願望，不能修改文件或操作別人的願望。其他集合仍禁止存取。</div>
+</section></div>
+<div class="fb-next"><strong>設定 1–7 都完成了嗎？</strong><p>接下來複製下方的 <a href="#firebase-connect">提示詞 M</a>，把第 4 步記事本中的完整 firebaseConfig 放進括號所在位置，再貼回原本的 Google AI Studio 專案。等 AI 修改完成後，按照第 8 步測試。</p></div>
+<p class="fb-sources"><strong>官方參考：</strong><a href="https://firebase.google.com/docs/web/setup" target="_blank" rel="noopener">Web 設定</a> · <a href="https://firebase.google.com/docs/firestore/quickstart" target="_blank" rel="noopener">Firestore 建立</a> · <a href="https://firebase.google.com/docs/auth/web/google-signin" target="_blank" rel="noopener">Google 登入</a> · <a href="https://firebase.google.com/docs/auth/faq-and-troubleshooting" target="_blank" rel="noopener">授權網域</a> · <a href="https://firebase.google.com/docs/firestore/security/get-started" target="_blank" rel="noopener">安全規則</a> · <a href="https://firebase.google.com/codelabs/firebase-get-to-know-web" target="_blank" rel="noopener">官方圖文實作教學</a></p></div><section class="prompt" id="firebase-connect" data-search="提示詞 M｜手動設定後交給 AI 串接 將手動取得的 firebaseConfig 貼給 AI，讓它在原專案串接資料庫。"><details open><summary class="prompt-head"><div><h3>提示詞 M｜手動設定後交給 AI 串接</h3><p>將手動取得的 firebaseConfig 貼給 AI，讓它在原專案串接資料庫。</p><p class="prompt-meta">簡報 66 頁・手動路線</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-firebase-connect">我已依手動教學建立 Firebase 專案、Firestore、Google Authentication，並準備好網頁設定 firebaseConfig。
 請在原有專案中接上這個 Firebase，依照提示詞 L 的功能與資料結構要求升級新年許願星；保留其餘功能。
 
 Firebase 網頁設定：［貼上我自己的 firebaseConfig 物件］
@@ -335,7 +421,21 @@ Firebase 網頁設定：［貼上我自己的 firebaseConfig 物件］
 請說明如何在 Firestore Rules 貼上規則及 Publish，如何確認 Authentication 的 Authorized domains 包含正式網站網域。
 不得改成開放式寫入，不要求服務帳戶私鑰或 Gemini 金鑰。
 先在預覽驗證，再列出 GitHub Pages 正式網址的登入、跨裝置同步與權限測試清單。
-若發生錯誤，顯示原因，保留本機版作為暫存備份，使用提示詞 E 修正並重測雲端功能。</pre><div class="actions"><button type="button" class="copy" data-copy="firebase-connect">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="firebase-connect"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>登入可新增一顆星，訪客可讀，只有本人可刪除；跨裝置能同步，原本功能仍在。</div></div></details></section><div class="intro" id="firebase-verify"><h3>手動設定 8：測試（簡報 67 頁）</h3><ol class="gh-steps"><li>AI Studio 預覽登入，寫一則測試願望。</li><li>Firebase Console → Firestore → Data，確認出現 wishes 集合、UID 文件與 text、createdAt。</li><li>用不同裝置或第二個帳號查看，確認可讀、未登入不能新增、別人不能刪除。</li><li>刪除自己的願望，重新整理後確認仍正確；正式網址上線後再測 Google 登入、同步及權限。</li></ol><p>完成 Firebase 登入、同步與權限測試後，再進行 GitHub Pages 發布。若串接失敗，使用提示詞 E 修正並重測。</p></div></section><section class="prompt-group publish"><h2 class="section-title">GitHub Pages 網站發布</h2><section class="prompt" id="publish" data-search="提示詞 N｜整理 GitHub Pages 靜態檔案 將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。"><details open><summary class="prompt-head"><div><h3>提示詞 N｜整理 GitHub Pages 靜態檔案</h3><p>將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。</p><p class="prompt-meta">簡報 71–73 頁</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-publish">我要把目前的跨年個人網站部署到 GitHub Pages（公開儲存庫）。
+若發生錯誤，顯示原因，保留本機版作為暫存備份，使用提示詞 E 修正並重測雲端功能。</pre><div class="actions"><button type="button" class="copy" data-copy="firebase-connect">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="firebase-connect"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>登入可新增一顆星，訪客可讀，只有本人可刪除；跨裝置能同步，原本功能仍在。</div></div></details></section><div class="intro" id="firebase-verify"><h3>手動設定 8：測試與驗收（簡報 67 頁）</h3><div class="fb-guide">
+<section class="fb-step"><h4><span class="fb-num">08</span> 測試網站是否真的連上 Firebase</h4><ol>
+<li>回到 Google AI Studio 原本的專案，等提示詞 M 的修改完成，再開啟 Preview（預覽）。</li>
+<li>在自己的網站上，找到新年許願星功能，點 Google 登入，使用測試帳號登入。</li>
+<li>輸入一則 1–40 字的測試願望，例如「新的一年學會做網站」，再送出。</li>
+<li>回到 Firebase Console，左側選 Firestore → 上方 <strong>Data（資料）</strong>。重新整理後，應看到 <code>wishes</code> 集合；點入可看到以登入者 UID 命名的文件，內含 <code>text</code> 與 <code>createdAt</code> 欄位。注意：這份資料會公開讀取，不放姓名或聯絡方式。</li>
+<li>重新整理網站，確認願望仍在。使用另一個瀏覽器、無痕視窗或其他裝置打開網站，確認也能看到願望。</li>
+<li>登出後嘗試新增願望，應被拒絕或提示必須登入；使用第二個 Google 帳號，確認不能刪除第一個帳號的願望。第一個帳號登入後，則可以刪除自己的願望，並從 Firestore Data 確認已刪除。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：登入、寫入、重新整理、跨裝置同步、登出限制、本人刪除均正常。若 AI Studio 預覽受限制，可先釐清原因並完成發布準備；正式網址上線後要重測所有項目，未成功前不要宣稱已雲端同步。</div></section>
+<section class="fb-step"><h4>遇到錯誤怎麼辦？</h4><dl class="fb-trouble">
+<dt>auth/unauthorized-domain（登入網域未授權）</dt><dd>回第 6 步確認正式網站的主機名稱是否已加入 Authorized domains，並確認 Google 登入已啟用。</dd>
+<dt>auth/operation-not-allowed（登入方式未啟用）</dt><dd>回第 5 步查看 Google 登入是否已啟用並儲存。</dd>
+<dt>Missing or insufficient permissions（權限不足）</dt><dd>確認使用自己的專案、已登入、Rules 已 Publish，並使用 UID 作為文件 ID、正確欄位及伺服器時間。不要為了排錯而把規則改成全開放。</dd>
+<dt>網站有星星，但 Firestore Data 沒有資料</dt><dd>檢查 firebaseConfig 是否屬於正確的 Firebase 專案，以及網頁是否顯示本機模式；複製錯誤訊息，使用提示詞 E 請 AI 修正，再從第 8 步重測。</dd>
+</dl></section></div><p>確認資料庫功能並完成測試後，就可以繼續下方 GitHub Pages 發布教學。正式網址上線後再確認一次登入、同步與權限。</p></div></section><section class="prompt-group publish"><h2 class="section-title">GitHub Pages 網站發布</h2><section class="prompt" id="publish" data-search="提示詞 N｜整理 GitHub Pages 靜態檔案 將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。"><details open><summary class="prompt-head"><div><h3>提示詞 N｜整理 GitHub Pages 靜態檔案</h3><p>將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。</p><p class="prompt-meta">簡報 71–73 頁</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-publish">我要把目前的跨年個人網站部署到 GitHub Pages（公開儲存庫）。
 請延續目前的專案，保留所有已完成的內容、配色、導覽、深色模式與跨年功能。
 
 請先確認專案是可靜態發布的前端網頁：
