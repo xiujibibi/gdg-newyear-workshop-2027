@@ -89,7 +89,22 @@ main.toc-hidden{grid-template-columns:58px minmax(0,1fr);gap:14px}
 .fb-next p{margin:6px 0 0}.fb-sources{font-size:.9rem;color:#52627b;line-height:1.9}
 .fb-trouble{margin:12px 0 0}.fb-trouble dt{font-weight:700;color:#263e64;overflow-wrap:anywhere;margin-top:13px}.fb-trouble dd{margin:4px 0 12px;color:#38485e}
 @media(max-width:780px){.fb-step{padding:14px 12px}.fb-step h4{font-size:1.04rem}.fb-guide{gap:12px}.fb-step ol{padding-left:1.3em}.fb-num{min-width:30px;height:30px}#firebase-manual,#firebase-verify{padding-left:14px;padding-right:14px}}
-</style></head><body><header><div class="fireworks" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="brand">GDG on Campus STUST</div><h1>Vibe Coding工作坊-<br>創建你的跨年個人網站</h1><p class="event-meta">2026/12/30 ・ 17:00–20:00 ・ 2027 跨年工作坊</p><p>從個人網站出發，延伸五個跨年互動小物。每次將完整提示詞一次貼入同一個 Google AI Studio 專案，完成檢查後再繼續。</p><div class="hero-links"><a href="https://aistudio.google.com/" target="_blank" rel="noopener">開啟 Google AI Studio</a><a href="https://0315huifeng.github.io/newyear-2027/" target="_blank" rel="noopener">跨年範例網站</a><a href="https://web.gdg-stust.workers.dev/" target="_blank" rel="noopener">GDG STUST</a><a href="https://web.gdg-stust.workers.dev/vote" target="_blank" rel="noopener">作品投票</a></div></header><main><div class="toc-shell"><aside class="sidebar" aria-labelledby="tocTitle"><div class="toc-head"><h2 id="tocTitle">教材目錄</h2><button type="button" class="toc-toggle" id="tocToggle" aria-controls="tocContent" aria-expanded="true" aria-label="隱藏教材目錄" title="隱藏教材目錄"><span class="toc-icon" id="tocIcon" aria-hidden="true">‹</span><span id="tocLabel">隱藏</span></button></div><div id="tocContent"><p class="toc-size-help">拖曳右側分隔線調整寬度</p><label for="search">搜尋提示詞</label><input id="search" type="search" placeholder="例如：明信片、GitHub"><div class="progress"><span id="bar"></span></div><p id="progressText" aria-live="polite"></p><nav><ul class="route-nav"><li><a href="#route">課程路線（17:00–20:00）</a></li></ul><strong>個人網站</strong><ul><li><a href="#pA">提示詞 A｜建立網站初版</a></li><li><a href="#pB">提示詞 B｜換成自己的內容</a></li><li><a href="#pC">提示詞 C｜調整配色與留白</a></li><li><a href="#pD">提示詞 D｜加入可來回切換的深色模式</a></li><li><a href="#pE">提示詞 E｜回報並修正一個問題</a></li></ul><strong>跨年主題</strong><ul><li><a href="#newyear-prep">提示詞 F｜換上跨年夜空</a></li><li><a href="#newyear-1">提示詞 G｜全球時區倒數地圖</a></li><li><a href="#newyear-2">提示詞 H｜抽籤</a></li><li><a href="#newyear-3">提示詞 I｜明信片工作坊</a></li><li><a href="#newyear-4">提示詞 J｜留言新年許願星</a></li><li><a href="#newyear-5">提示詞 K｜跨年倒數日曆</a></li></ul><strong>Firebase 資料庫</strong><ul><li><a href="#firebase-ai">提示詞 L｜AI 協助建立 Firebase</a></li><li><a href="#firebase-manual">手動設定 1–7</a></li><li><a href="#firebase-connect">提示詞 M｜手動設定後串接</a></li><li><a href="#firebase-verify">手動設定 8：驗收</a></li></ul><strong>公開部署</strong><ul><li><a href="#publish">提示詞 N｜整理 GitHub Pages 靜態檔案</a></li><li><a href="#publish-manual">GitHub Pages 手動上傳教學</a></li><li><a href="#update">提示詞 O｜發布後更新與驗收</a></li></ul></nav><div class="tools"><button type="button" id="openAll">展開全部</button><button type="button" id="closeAll">收合全部</button><button type="button" id="reset">重設進度</button></div></div></aside><div class="toc-grip" id="tocGrip" role="separator" aria-orientation="vertical" tabindex="0" aria-label="調整教材目錄寬度" aria-controls="tocContent" aria-valuemin="210" aria-valuemax="420" aria-valuenow="275" title="拖曳調整寬度；方向鍵調整，雙擊恢復預設"></div></div><article><section class="intro"><h2>開始之前</h2><ol><li>準備 Google AI Studio 與已驗證 Email 的 GitHub 帳號。</li><li>先完成提示詞 A–E 的個人網站，再貼 F 換上跨年夜空、完成 J 的許願星，並從 G、H、I、K 依時間挑選其他小物。接著依提示詞 L 或手動教學搭配 M 完成 Firebase 設定與串接。</li><li>每次都在同一個專案對話中貼一段，檢查通過後才繼續。若出錯使用提示詞 E。</li><li>［ ］或【 】內自行填寫，沒有資料先填「待補」。不要貼電話、地址、學號、密碼或私密金鑰。</li><li>每段完成先保存能用的版本。最後把正式靜態檔案部署到 GitHub Pages。</li></ol><p>50 分鐘的跨年實作中，優先完成 F、J，再進行 Firebase L–M，讓許願星支援跨裝置同步。其他跨年小物依實作進度安排。倒數日曆 K 保留 localStorage。完成資料庫測試後再發布網站。</p></section><section class="intro schedule" id="route" aria-labelledby="route-title"><h2 id="route-title">課程路線</h2><p class="schedule-sub">17:00–20:00，共 180 分鐘</p><table class="schedule-table"><thead><tr><th scope="col">活動時間</th><th scope="col">課程階段</th><th scope="col">時長</th></tr></thead><tbody><tr><th scope="row">17:00–17:20</th><td><strong>簡單介紹</strong><span>認識 GDG、Vibe Coding 與工具</span></td><td>20 分鐘</td></tr><tr><th scope="row">17:20–18:10</th><td><strong>個人網站實作</strong><span>建立初版、個人化、測試與備份</span></td><td>50 分鐘</td></tr><tr><th scope="row">18:10–18:20</th><td><strong>個人網站分享</strong><span>展示初版，交流設計與修改</span></td><td>10 分鐘</td></tr><tr><th scope="row">18:20–19:10</th><td><strong>跨年主題實作</strong><span>跨年小物與 Firebase 實作</span></td><td>50 分鐘</td></tr><tr><th scope="row">19:10–19:20</th><td><strong>跨年作品分享</strong><span>操作互動小物，交流成果</span></td><td>10 分鐘</td></tr><tr><th scope="row">19:20–19:40</th><td><strong>GitHub Pages</strong><span>部署網站並取得公開網址</span></td><td>20 分鐘</td></tr><tr><th scope="row">19:40–20:00</th><td><strong>作品評選與投票</strong><span>檢查公開網址，參與作品投票</span></td><td>20 分鐘</td></tr></tbody></table></section><section class="prompt-group personal"><h2 class="section-title">個人網站</h2><section class="prompt" id="pA" data-search="提示詞 A｜建立網站初版 先用範例人物「小清」做出第一個看得見的網站，也可以直接換成自己的內容。"><details open><summary class="prompt-head"><div><h3>提示詞 A｜建立網站初版</h3><p>先用範例人物「小清」做出第一個看得見的網站，也可以直接換成自己的內容。</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-pA">請建立繁體中文的單頁個人網站，給 GDGoC 社群夥伴看。
+
+/* GitHub Pages guided publishing */
+#publish-manual,#publish-manual .fb-step{scroll-margin-top:24px}
+.gh-subhead{font-size:1rem;color:#2358a9;margin:19px 0 7px;border-bottom:1px solid #dce3ef;padding-bottom:6px}
+.gh-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}
+.gh-tree{border:1px solid #dce3ef;border-radius:6px;padding:12px;background:#f8faff;min-width:0;overflow-wrap:anywhere}
+.gh-tree.good{border-left:3px solid #34a853}.gh-tree.bad{border-left:3px solid #ea4335}
+.gh-tree pre{font: .88rem/1.65 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0;color:#243c65}
+.gh-tree p{margin:7px 0 0;font-size:.92rem}
+.gh-settings,.gh-live{padding:13px 15px;background:#eef3fb;border:1px solid #dce3ef;border-radius:6px;margin:12px 0}
+.gh-settings p{margin:0 0 9px}.gh-settings dl{display:grid;grid-template-columns:minmax(65px,auto) minmax(0,1fr);gap:6px 12px;margin:10px 0}
+.gh-settings dt{font-weight:700;color:#263e64}.gh-settings dd{margin:0;padding:5px 8px;background:#fff;border:1px solid #c0cde4;border-radius:4px;overflow-wrap:anywhere}
+.gh-settings-note{font-size:.91rem}.gh-live{background:#eaf6ed;color:#19482b;border-color:#c6e5ce}
+.gh-live p{font-size:.9rem;margin:6px 0 0}.gh-success{color:#1f7841;font-weight:700}.gh-wait{color:#95660e;font-weight:700}.gh-error{color:#b8322c;font-weight:700}
+@media(max-width:780px){#publish-manual{padding-left:14px;padding-right:14px}.gh-compare{grid-template-columns:1fr}}
+</style></head><body><header><div class="fireworks" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="brand">GDG on Campus STUST</div><h1>Vibe Coding工作坊-<br>創建你的跨年個人網站</h1><p class="event-meta">2026/12/30 ・ 17:00–20:00 ・ 2027 跨年工作坊</p><p>從個人網站出發，延伸五個跨年互動小物。每次將完整提示詞一次貼入同一個 Google AI Studio 專案，完成檢查後再繼續。</p><div class="hero-links"><a href="https://aistudio.google.com/" target="_blank" rel="noopener">開啟 Google AI Studio</a><a href="https://0315huifeng.github.io/newyear-2027/" target="_blank" rel="noopener">跨年範例網站</a><a href="https://web.gdg-stust.workers.dev/" target="_blank" rel="noopener">GDG STUST</a><a href="https://web.gdg-stust.workers.dev/vote" target="_blank" rel="noopener">作品投票</a></div></header><main><div class="toc-shell"><aside class="sidebar" aria-labelledby="tocTitle"><div class="toc-head"><h2 id="tocTitle">教材目錄</h2><button type="button" class="toc-toggle" id="tocToggle" aria-controls="tocContent" aria-expanded="true" aria-label="隱藏教材目錄" title="隱藏教材目錄"><span class="toc-icon" id="tocIcon" aria-hidden="true">‹</span><span id="tocLabel">隱藏</span></button></div><div id="tocContent"><p class="toc-size-help">拖曳右側分隔線調整寬度</p><label for="search">搜尋提示詞</label><input id="search" type="search" placeholder="例如：明信片、GitHub"><div class="progress"><span id="bar"></span></div><p id="progressText" aria-live="polite"></p><nav><ul class="route-nav"><li><a href="#route">課程路線（17:00–20:00）</a></li></ul><strong>個人網站</strong><ul><li><a href="#pA">提示詞 A｜建立網站初版</a></li><li><a href="#pB">提示詞 B｜換成自己的內容</a></li><li><a href="#pC">提示詞 C｜調整配色與留白</a></li><li><a href="#pD">提示詞 D｜加入可來回切換的深色模式</a></li><li><a href="#pE">提示詞 E｜回報並修正一個問題</a></li></ul><strong>跨年主題</strong><ul><li><a href="#newyear-prep">提示詞 F｜換上跨年夜空</a></li><li><a href="#newyear-1">提示詞 G｜全球時區倒數地圖</a></li><li><a href="#newyear-2">提示詞 H｜抽籤</a></li><li><a href="#newyear-3">提示詞 I｜明信片工作坊</a></li><li><a href="#newyear-4">提示詞 J｜留言新年許願星</a></li><li><a href="#newyear-5">提示詞 K｜跨年倒數日曆</a></li></ul><strong>Firebase 資料庫</strong><ul><li><a href="#firebase-ai">提示詞 L｜AI 協助建立 Firebase</a></li><li><a href="#firebase-manual">手動設定 1–7</a></li><li><a href="#firebase-connect">提示詞 M｜手動設定後串接</a></li><li><a href="#firebase-verify">手動設定 8：驗收</a></li></ul><strong>公開部署</strong><ul><li><a href="#publish">提示詞 N｜整理 GitHub Pages 靜態檔案</a></li><li><a href="#publish-manual">GitHub Pages 串接與手動發布</a></li><li><a href="#update">提示詞 O｜發布後更新與驗收</a></li></ul></nav><div class="tools"><button type="button" id="openAll">展開全部</button><button type="button" id="closeAll">收合全部</button><button type="button" id="reset">重設進度</button></div></div></aside><div class="toc-grip" id="tocGrip" role="separator" aria-orientation="vertical" tabindex="0" aria-label="調整教材目錄寬度" aria-controls="tocContent" aria-valuemin="210" aria-valuemax="420" aria-valuenow="275" title="拖曳調整寬度；方向鍵調整，雙擊恢復預設"></div></div><article><section class="intro"><h2>開始之前</h2><ol><li>準備 Google AI Studio 與已驗證 Email 的 GitHub 帳號。</li><li>先完成提示詞 A–E 的個人網站，再貼 F 換上跨年夜空、完成 J 的許願星，並從 G、H、I、K 依時間挑選其他小物。接著依提示詞 L 或手動教學搭配 M 完成 Firebase 設定與串接。</li><li>每次都在同一個專案對話中貼一段，檢查通過後才繼續。若出錯使用提示詞 E。</li><li>［ ］或【 】內自行填寫，沒有資料先填「待補」。不要貼電話、地址、學號、密碼或私密金鑰。</li><li>每段完成先保存能用的版本。最後把正式靜態檔案部署到 GitHub Pages。</li></ol><p>50 分鐘的跨年實作中，優先完成 F、J，再進行 Firebase L–M，讓許願星支援跨裝置同步。其他跨年小物依實作進度安排。倒數日曆 K 保留 localStorage。完成資料庫測試後再發布網站。</p></section><section class="intro schedule" id="route" aria-labelledby="route-title"><h2 id="route-title">課程路線</h2><p class="schedule-sub">17:00–20:00，共 180 分鐘</p><table class="schedule-table"><thead><tr><th scope="col">活動時間</th><th scope="col">課程階段</th><th scope="col">時長</th></tr></thead><tbody><tr><th scope="row">17:00–17:20</th><td><strong>簡單介紹</strong><span>認識 GDG、Vibe Coding 與工具</span></td><td>20 分鐘</td></tr><tr><th scope="row">17:20–18:10</th><td><strong>個人網站實作</strong><span>建立初版、個人化、測試與備份</span></td><td>50 分鐘</td></tr><tr><th scope="row">18:10–18:20</th><td><strong>個人網站分享</strong><span>展示初版，交流設計與修改</span></td><td>10 分鐘</td></tr><tr><th scope="row">18:20–19:10</th><td><strong>跨年主題實作</strong><span>跨年小物與 Firebase 實作</span></td><td>50 分鐘</td></tr><tr><th scope="row">19:10–19:20</th><td><strong>跨年作品分享</strong><span>操作互動小物，交流成果</span></td><td>10 分鐘</td></tr><tr><th scope="row">19:20–19:40</th><td><strong>GitHub Pages</strong><span>部署網站並取得公開網址</span></td><td>20 分鐘</td></tr><tr><th scope="row">19:40–20:00</th><td><strong>作品評選與投票</strong><span>檢查公開網址，參與作品投票</span></td><td>20 分鐘</td></tr></tbody></table></section><section class="prompt-group personal"><h2 class="section-title">個人網站</h2><section class="prompt" id="pA" data-search="提示詞 A｜建立網站初版 先用範例人物「小清」做出第一個看得見的網站，也可以直接換成自己的內容。"><details open><summary class="prompt-head"><div><h3>提示詞 A｜建立網站初版</h3><p>先用範例人物「小清」做出第一個看得見的網站，也可以直接換成自己的內容。</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-pA">請建立繁體中文的單頁個人網站，給 GDGoC 社群夥伴看。
 範例人物是小清，資工系學生，希望找夥伴一起做專案。
 介紹：喜歡把課堂學到的程式做成小工具。
 技能：HTML、CSS、Python；興趣：AI 應用與攝影。
@@ -435,35 +450,130 @@ Firebase 網頁設定：［貼上我自己的 firebaseConfig 物件］
 <dt>auth/operation-not-allowed（登入方式未啟用）</dt><dd>回第 5 步查看 Google 登入是否已啟用並儲存。</dd>
 <dt>Missing or insufficient permissions（權限不足）</dt><dd>確認使用自己的專案、已登入、Rules 已 Publish，並使用 UID 作為文件 ID、正確欄位及伺服器時間。不要為了排錯而把規則改成全開放。</dd>
 <dt>網站有星星，但 Firestore Data 沒有資料</dt><dd>檢查 firebaseConfig 是否屬於正確的 Firebase 專案，以及網頁是否顯示本機模式；複製錯誤訊息，使用提示詞 E 請 AI 修正，再從第 8 步重測。</dd>
-</dl></section></div><p>確認資料庫功能並完成測試後，就可以繼續下方 GitHub Pages 發布教學。正式網址上線後再確認一次登入、同步與權限。</p></div></section><section class="prompt-group publish"><h2 class="section-title">GitHub Pages 網站發布</h2><section class="prompt" id="publish" data-search="提示詞 N｜整理 GitHub Pages 靜態檔案 將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。"><details open><summary class="prompt-head"><div><h3>提示詞 N｜整理 GitHub Pages 靜態檔案</h3><p>將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。</p><p class="prompt-meta">簡報 71–73 頁</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-publish">我要把目前的跨年個人網站部署到 GitHub Pages（公開儲存庫）。
-請延續目前的專案，保留所有已完成的內容、配色、導覽、深色模式與跨年功能。
+</dl></section></div><p>確認資料庫功能並完成測試後，就可以繼續下方 GitHub Pages 發布教學。正式網址上線後再確認一次登入、同步與權限。</p></div></section><section class="prompt-group publish"><h2 class="section-title">GitHub Pages 網站發布</h2><section class="prompt" id="publish" data-search="提示詞 N｜整理 GitHub Pages 靜態檔案 將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。"><details open><summary class="prompt-head"><div><h3>提示詞 N｜整理 GitHub Pages 靜態檔案</h3><p>將目前能正常執行的版本整理成純前端網站，使用 GitHub Pages 公開分享。</p><p class="prompt-meta">簡報 71–73 頁</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-publish">我要把目前的跨年個人網站發布到 GitHub Pages，並由我親自在 GitHub 設定發布來源。
+請延續原本的 AI Studio 專案，保留所有個人內容、網站風格、導覽、深色模式、跨年小物與 Firebase 功能。
 
-請先確認專案是可靜態發布的前端網頁：
-- 不使用需要在伺服器執行的 API、Node 伺服器或 Gemini 金鑰；保留 Firebase Web SDK 與自己的網頁設定。
-- 如果目前使用 React/Vite 等建置工具，請將 base 設定為 ./，完成正式建置，將 build 輸出整理到 docs/。
-- 如果已經是純 HTML/CSS/JavaScript，請將完整網站檔案整理到 docs/。
-- docs/ 最外層必須有 index.html，並保留所有需要的 CSS、JS、圖片與 assets/。
-- 讓檔案使用相對路徑，適用於 https://帳號.github.io/儲存庫名稱/ 的子路徑。
-- 在 docs/ 加上空白的 .nojekyll 檔案。
-- 不要把 .env、Gemini API 金鑰、密碼、服務帳戶私鑰、node_modules 或私人測試資料放進公開檔案。Firebase Web SDK 的 firebaseConfig 是網頁設定，安全性由權限規則管理。
+1. 確認網站能以靜態前端執行；如果有 Node.js 後端、伺服器 API 或 Gemini API 呼叫，請先告訴我哪些功能不能在 GitHub Pages 上直接使用，並提出保留功能的安全替代方案。不要暴露任何私密金鑰。
+2. 若是 React／Vite 專案，保留原本設定，將 Vite 的 base 設為 './'（或正確的儲存庫子路徑），實際執行原專案的正式 build 指令。若是純 HTML/CSS/JavaScript，直接整理可執行的檔案。
+3. 在專案根目錄建立 docs/，將完整建置產物放入其中，而非把 src/、原始 index.html 或 dist/ 整個資料夾再包一層放入 docs/。
+4. 確認 docs/index.html 可被瀏覽器從 GitHub Pages 子路徑載入，所有 CSS、JS、圖片、字型及 assets 均包含且路徑正確；新增空白的 docs/.nojekyll。
+5. 確認 docs/ 實際存在於專案檔案中，沒有被 .gitignore 排除，且 GitHub 同步時能包含這些檔案，而非只在暫時的建置環境存在。
+6. 檢查整個將公開的儲存庫，不上傳 .env、Gemini API 金鑰、密碼、服務帳戶私鑰、node_modules 或私人資料；保留 Firebase Web SDK 的公開網頁設定，並維護原有安全規則。
+7. 如果你無法實際執行 build 或將輸出寫入可同步的 workspace，請明確告知尚未產生 docs/。請列出目前專案的實際建置指令及輸出目錄，讓我手動下載、解壓縮、建置，並將產物上傳到原 GitHub 儲存庫。
+8. 請列出 docs/ 的實際檔案清單，說明如何檢查資源是否齊全。不要建立自訂 GitHub Actions 自動部署流程，不要自動發布，也不要聲稱已經發布成功。
 
-如果目前的 AI 工具無法執行 npm build，請清楚列出如何下載 ZIP、解壓縮、
-在終端機切到專案資料夾、安裝依賴並執行專案既有的 build 指令，
-以及如何將 dist/（或實際輸出資料夾）內的檔案複製到 docs/。
-若不想使用終端機，請說明如何改成可直接開啟的靜態前端版本，保留目前功能。
+我會自行將檔案同步到 GitHub，確認 main 分支中的 docs/index.html，並在 Settings → Pages 設定 Deploy from a branch、main、/docs，取得公開網址。</pre><div class="actions"><button type="button" class="copy" data-copy="publish">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="publish"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>確認實際產生 docs/index.html、docs/.nojekyll 及完整建置資源；未被 .gitignore 排除。若 AI 無法產生或同步 docs，跟著手動建置步驟完成，再進入 Pages 設定。</div></div></details></section><div class="intro" id="publish-manual"><h3>GitHub Pages 手動發布（簡報 74–80 頁）</h3>
+<p>本次採用 <strong>AI Studio 串接 GitHub</strong>，讓學員親自確認網站檔案並設定 Pages。若同步不到建置檔案，也能使用手動上傳完成發布。不需要撰寫自訂 GitHub Actions 工作流程。</p>
+<div class="fb-path"><strong>發布路線：</strong>提示詞 N → 檢查 docs → 串接 GitHub／上傳 → 設定 Pages → 查詢部署狀態 → 取得網址及驗收</div>
+<div class="fb-warning"><strong>重要：</strong>把 AI Studio 的專案推送到 GitHub，只代表程式碼已上傳，並不代表網站已經建置或發布。若使用 main /docs 發布，GitHub 儲存庫中必須真的有 docs/index.html。</div>
+<div class="fb-guide">
+<section class="fb-step" id="publish-prepare"><h4><span class="fb-num">01</span> 在 AI Studio 準備發布檔案</h4><p class="fb-purpose">先準備瀏覽器可以直接使用的版本，而不是只上傳開發中的程式碼。</p><ol>
+<li>回到原本的 Google AI Studio 專案，複製上方 <a href="#publish">提示詞 N</a> 並貼入對話。</li>
+<li>等待 AI 修改完成，在 Preview（預覽）確認原本的網站內容和互動仍正常。</li>
+<li>切換到 <strong>Code（程式碼）</strong>，查看專案檔案列表。若有 package.json、vite.config.ts、src/ 或 .tsx，通常需要先建置；原始 index.html 可能仍依賴開發環境。</li>
+<li>確認 AI 已實際產生 <code>docs/</code>，展開查看 <code>index.html</code>、<code>.nojekyll</code>（隱藏檔可能不顯示）與網站所需資源，而不是只在對話中列出一份預計檔案清單。</li>
+<li>若沒有 docs/，或只有 dist/、src/、package.json，請不要直接設定 Pages 的 /docs。先透過 <a href="#publish-local-build">第 4 步手動建置</a> 補齊，或在同步時使用第 5 步上傳建置產物。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：AI Studio 中已確認可部署檔案，或已知道尚需手動建置哪些檔案。</div></section>
 
-完成後列出 docs/ 的完整目錄與發布前測試清單。
-不要聲稱已部署成功，我會自行在 GitHub 開啟 Pages 並測試正式網址。</pre><div class="actions"><button type="button" class="copy" data-copy="publish">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="publish"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>確認 docs/index.html、相對路徑、所有資源及 .nojekyll；無敏感資料；將可發布的靜態檔案準備完成。</div></div></details></section><div class="intro" id="publish-manual"><h3>GitHub Pages 手動發布（簡報 74–80 頁）</h3><ol class="gh-steps"><li><strong>下載並解壓縮：</strong>AI Studio 選 Download／Export ZIP，把檔案保存到電腦後解壓。不要直接上傳 ZIP。確認專案類型。</li><li><strong>純 HTML/CSS/JS：</strong>建立 docs/，將 index.html、CSS、JS、圖片與 assets 等必要文件放入。</li><li><strong>React／Vite：</strong>確認 vite.config 中 base: './'；安裝 Node.js LTS，在有 package.json 的專案目錄開終端機，執行 <code>npm install</code> 與 <code>npm run build</code>。將 dist/（或實際輸出資料夾）內所有文件複製到 docs/。不要上傳原始碼 ZIP 或 node_modules。</li><li><strong>確認上傳內容：</strong>docs/index.html、docs/.nojekyll（空白檔）、docs/assets/ 與所有網站需要的 CSS、JS、圖片。保留相對路徑。若 .nojekyll 未被上傳，GitHub 選 Add file → Create new file，填 docs/.nojekyll，提交空檔。不要放私人 .env、Gemini API 金鑰、服務帳戶私鑰、密碼或私人資料；若使用 Firebase Web SDK，網頁設定 firebaseConfig 可以保留。</li><li><strong>建立公開儲存庫：</strong>登入 GitHub，右上角 + → New repository，命名 portfolio-2027（可自訂），選 Public → Create repository。</li><li><strong>上傳資料夾：</strong>空 repo 點 uploading an existing file；有檔案選 Add file → Upload files。將整個 docs 資料夾拖入儲存庫根目錄，確認清單是 docs/index.html 而非 docs/docs/index.html。填變更說明，按 Commit changes。確認 Code 分頁能打開 docs/index.html。</li><li><strong>設定 GitHub Pages：</strong>Settings → Pages → Source：Deploy from a branch → Branch：main → folder：/docs → Save。若 index.html 直接放在根目錄則選 /(root)。</li><li><strong>取得網址：</strong>等待 Actions／Pages 部署完成，回 Settings → Pages 按 Visit site；專案網址 https://你的帳號.github.io/儲存庫名稱/。無痕視窗與手機測試；並測試 Google 登入、留言及同步。</li><li><strong>更新：</strong>使用提示詞 O 整理新的 docs/，回原 repo 上傳替換並 Commit changes。檢查 Actions，再用原網址重新整理。若 404 檢查分支、資料夾及 index.html；白畫面檢查是否為正式 build、資源路徑與 Console。</li></ol><pre class="prompt-code">portfolio-2027/（儲存庫根目錄）
+<section class="fb-step" id="publish-sync"><h4><span class="fb-num">02</span> 在 AI Studio 串接 GitHub</h4><p class="fb-purpose">將網站專案推送到自己的 GitHub 儲存庫。</p><ol>
+<li>在 AI Studio 原專案中開啟 <strong>Settings（設定）</strong>，找到 <strong>GitHub</strong> 頁籤；部分畫面可能也有 GitHub 或 Export 選單。</li>
+<li>若尚未連線，點擊 Connect 或 Sign in to GitHub（連接／登入），依畫面完成自己的 GitHub 帳號授權。只授權這次工作坊需要的儲存庫權限。</li>
+<li>在 GitHub 設定中選擇建立新儲存庫（Create repository）或連結已建立、尚未存放其他作品的儲存庫。</li>
+<li>Repository name（儲存庫名稱）輸入例如 <code>portfolio-2027</code>，可自訂。建議只使用英文字母、數字和連字號。</li>
+<li>公開前確認整個同步專案都沒有私人資料、.env、Gemini 金鑰或服務帳戶私鑰；若無法確認，先保持私有或改用只上傳建置產物的方式。GitHub Free 使用公開儲存庫可設定 Pages。</li>
+<li>確認要上傳的帳號、儲存庫及分支，再依畫面按 Push／Sync（推送／同步），等待成功提示。若需要填寫 commit message（提交說明），可寫 <code>Prepare website for GitHub Pages</code>。</li>
+<li>打開 GitHub 的儲存庫頁面，確認在自己的 GitHub 帳號下。若無法使用串接或授權，跳到第 5 步，以網頁手動建立及上傳。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：GitHub 可以看到自己的儲存庫與剛提交的程式碼。這一步尚未對外發布網站。</div><p class="fb-sources"><a href="https://ai.google.dev/gemini-api/docs/aistudio-build-mode" target="_blank" rel="noopener">AI Studio 官方 GitHub 同步說明</a>（按鈕名稱可能依帳號及介面版本略有不同）</p></section>
+
+<section class="fb-step" id="publish-files"><h4><span class="fb-num">03</span> 確認 GitHub 真的收到 docs 資料夾</h4><p class="fb-purpose">這是部署前最重要的檢查，避免 Pages 找不到發布來源。</p><ol>
+<li>前往 <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>，開啟本次工作坊的儲存庫。</li>
+<li>點上方 <strong>Code（程式碼）</strong> 頁籤，從檔案列表左上方的分支選單確認目前為 <strong>main</strong>（若你使用其他分支，稍後 Pages 須選相同分支）。</li>
+<li>尋找並點入 <strong>docs</strong> 資料夾，確認能開啟 <strong>index.html</strong>，同一層也有 <strong>.nojekyll</strong> 以及需要的 CSS、JS、assets 或其他資源。</li>
+<li>不要只確認儲存庫最外層有 index.html；React／Vite 的根目錄 index.html 可能只是建置入口，不是完成品。</li>
+</ol><div class="gh-compare"><div class="gh-tree good"><strong>正確：選 main /docs</strong><pre>portfolio-2027/
 └── docs/
     ├── index.html
     ├── .nojekyll
-    ├── assets/
-    └── 其他必要 CSS、JS、圖片</pre><p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site" target="_blank" rel="noopener">GitHub 官方建立網站文件</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site" target="_blank" rel="noopener">設定發布來源</a> · <a href="https://vite.dev/guide/static-deploy.html" target="_blank" rel="noopener">Vite 靜態部署</a></p></div><section class="prompt" id="update" data-search="提示詞 O｜發布後更新與驗收 之後更新同一個網站時，重新整理建置輸出，不需要建立新的儲存庫。"><details open><summary class="prompt-head"><div><h3>提示詞 O｜發布後更新與驗收</h3><p>之後更新同一個網站時，重新整理建置輸出，不需要建立新的儲存庫。</p><p class="prompt-meta">簡報 81 頁</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-update">請檢查目前更新後的網站，保留原有個人資料、導覽、深色模式與全部跨年功能。
-確認電腦及手機寬度 390px 都可正常操作，不出現橫向溢出。
-重新產生可部署的 docs/ 靜態檔案，確認沒有 localhost 路徑、私人金鑰、密碼或私人資料；保留 Firebase 網頁設定並重測 Google 登入、同步和權限。
-列出需要上傳、替換，以及已經不再使用而應從 docs/ 刪除的檔案。
-提供更新完成後應重測的項目，不要宣稱已更新上線。
-我會在原 GitHub 儲存庫 Commit changes，等待 Pages 部署，再以原網址驗收。</pre><div class="actions"><button type="button" class="copy" data-copy="update">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="update"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>在原網址重新整理，看得到新功能；在無痕視窗與手機操作，確認公開瀏覽不需登入；確認雲端留言、登入與同步正常。</div></div></details></section></section></article></main><footer><strong>GDG on Campus STUST</strong><p><a href="https://web.gdg-stust.workers.dev/" target="_blank" rel="noopener">官方網站</a> · <a href="https://web.gdg-stust.workers.dev/vote" target="_blank" rel="noopener">作品評選 / 投票</a> · <a href="https://www.instagram.com/gdg.on.campus_stust/" target="_blank" rel="noopener">Instagram @gdg.on.campus_stust</a></p></footer><script>
+    └── assets/</pre><p>可以進入第 6 步設定 Pages。</p></div><div class="gh-tree bad"><strong>還不能選 /docs</strong><pre>portfolio-2027/
+├── src/
+├── index.html
+├── vite.config.ts
+└── package.json</pre><p>這只是常見 Vite 原始碼結構，尚未看到部署用的 docs。</p></div></div>
+<div class="fb-warning"><strong>沒有 docs 怎麼辦？</strong> 若 AI Studio 已有 docs，但 GitHub 沒有，先確認是否同步成功、分支一致、未被 .gitignore 排除；仍未出現就依第 4–5 步手動準備並上傳。若 AI Studio 自己也沒有 docs，就必須先建置。</div>
+<div class="fb-check"><strong>完成確認</strong>：在 GitHub 的 main 分支直接點開 docs/index.html，而非僅在 AI Studio 或自己的電腦看到該檔案。</div></section>
+
+<section class="fb-step" id="publish-local-build"><h4><span class="fb-num">04</span> 沒有 docs 時：手動下載與建置</h4><p class="fb-purpose">AI 若無法產生可同步的 docs，就在電腦上建立正式網站檔案；已確認 docs 齊全的學員可直接跳到第 6 步。</p>
+<h5 class="gh-subhead">A. 下載並解壓縮</h5><ol>
+<li>在 AI Studio 的 Code／Export 選單找到 <strong>Download as ZIP（下載 ZIP）</strong>，下載最新版本。</li>
+<li>在電腦的下載資料夾找到 ZIP，按右鍵 → 解壓縮（Extract All），進入解壓縮後的專案資料夾。不要直接將 ZIP 上傳到 Pages。</li>
+<li>檢查是否已經有完整 docs/；如果有，直接進入第 5 步。若只有 dist/，先確認它是當前版本、內含靜態 index.html 與所有資源，再把其內容整理到 docs/。</li>
+</ol>
+<h5 class="gh-subhead">B. 判斷網站類型</h5><div class="gh-compare"><div class="gh-tree"><strong>已可直接執行的純前端網站</strong><p>建立 docs 資料夾，將真正可直接執行的 index.html、CSS、JavaScript、圖片等全部複製進入，維持原有相對路徑。無需 npm 建置。</p></div><div class="gh-tree"><strong>React／Vite 等建置型專案</strong><p>如果看到 package.json、src/、vite.config.*，請先按照下方步驟產生正式輸出，再將輸出放進 docs。</p></div></div>
+<h5 class="gh-subhead">C. React／Vite：在自己的電腦編譯</h5><ol>
+<li>安裝 <a href="https://nodejs.org/" target="_blank" rel="noopener">Node.js LTS（長期支援版）</a>；已安裝者可先在命令提示字元執行 <code>node -v</code> 和 <code>npm -v</code>，確認顯示版本號。</li>
+<li>Windows 使用檔案總管進入那個<strong>直接看得到 package.json</strong> 的資料夾。點上方地址列，輸入 <code>cmd</code> 並按 Enter，即可在正確位置開啟命令提示字元。macOS 可在終端機切換到相同資料夾。</li>
+<li>Vite 專案的 vite.config.js 或 vite.config.ts 中，確認 <code>base: './'</code> 或正確儲存庫子路徑已設定；請 AI 保留其他設定。若仍是絕對路徑，發布到 /儲存庫名稱/ 時可能找不到資源。</li>
+<li>在終端機依序輸入以下指令，第一行完成後再執行第二行。如專案使用其他管理工具或 build 指令，以 package.json／提示詞 N 的實際結果為準。</li>
+</ol><pre class="prompt-code fb-example" id="code-github-build">npm install
+npm run build</pre><div class="actions"><button class="copy" type="button" data-copy="github-build">複製建置指令</button></div><ol start="5">
+<li>若終端機出現錯誤，先不要上傳；複製實際錯誤訊息給 AI，用提示詞 E 修正後重新建置。</li>
+<li>建置成功後，回到資料夾，通常會出現 <strong>dist</strong>（實際位置依專案設定）。若已直接輸出到 docs，則不必重複複製。</li>
+<li>在專案根目錄建立 <strong>docs</strong> 資料夾，打開 dist，將<strong>裡面的全部檔案與資料夾</strong>複製進 docs，而不是把 dist 資料夾整個包在 docs 裡。若是更新舊版，先保留備份並以完整新產物替換，不保留已失效的資源。</li>
+<li>在 docs 中建立名為 <code>.nojekyll</code> 的空白檔案（無 .txt 副檔名），避免 GitHub Pages 額外使用 Jekyll 處理靜態資源；若電腦無法建立，可在上傳後依第 5 步補建。</li>
+</ol>
+<div class="gh-compare"><div class="gh-tree good"><strong>正確</strong><pre>docs/
+├── index.html
+├── .nojekyll
+└── assets/</pre></div><div class="gh-tree bad"><strong>錯誤</strong><pre>docs/
+└── dist/
+    └── index.html</pre><p>多包了一層 dist，Pages 找不到首頁。</p></div></div>
+<div class="fb-check"><strong>完成確認</strong>：電腦的 docs 最外層有建置產物 index.html 和必要資源；不是只有 src、原始碼或 ZIP。</div></section>
+
+<section class="fb-step" id="publish-upload"><h4><span class="fb-num">05</span> 手動上傳 docs 到 GitHub</h4><p class="fb-purpose">串接失敗或 GitHub 缺少 docs 時，使用瀏覽器上傳，保留原本的儲存庫。</p>
+<h5 class="gh-subhead">已有 GitHub 儲存庫</h5><ol><li>回到剛才 AI Studio 串接的 GitHub 儲存庫，選 Code 與 main 分支。不要另外建立新儲存庫。</li><li>點擊 <strong>Add file（新增檔案）→ Upload files（上傳檔案）</strong>。</li></ol>
+<h5 class="gh-subhead">尚未建立 GitHub 儲存庫</h5><ol><li>在 GitHub 右上角點 <strong>＋ → New repository（新增儲存庫）</strong>。</li><li>Repository name 輸入例如 portfolio-2027，確認所傳檔案不含私密資料，選 Public（公開），按 Create repository（建立儲存庫）。</li><li>空白儲存庫可點 <strong>uploading an existing file（上傳現有檔案）</strong>，進入上傳頁面。</li></ol>
+<h5 class="gh-subhead">開始上傳與提交</h5><ol><li>將電腦的整個 docs 資料夾拖入 GitHub 上傳區。只上傳已整理的 docs，不要拖入整個下載專案、node_modules 或 ZIP。</li><li>等待清單載入，確認顯示 <code>docs/index.html</code>，並有必要的 <code>docs/assets/...</code> 等檔案；不要出現 docs/docs/index.html 或 docs/dist/index.html。</li><li>下方 Commit changes（提交變更）輸入說明，例如 <code>Add static website for GitHub Pages</code>。確認提交至 main 分支，再點 Commit changes。</li><li>回到 Code，展開 docs 檢查。若漏掉 .nojekyll，回到儲存庫根目錄點 <strong>Add file → Create new file</strong>，檔名輸入 <code>docs/.nojekyll</code>，內容留空，再提交。</li><li>如果已有舊 docs，僅替換檔案不一定會刪除舊資源；更新時按照 AI 列出的舊檔清單確認，不要誤刪仍在使用的資源。</li></ol>
+<div class="fb-check"><strong>完成確認</strong>：在 GitHub main 的 Code 頁面可以打開 docs/index.html，所有資源都已提交。若有手動修改，之後同步回 AI Studio 前先 Pull 並核對，避免被舊版覆蓋。</div></section>
+
+<section class="fb-step" id="publish-settings"><h4><span class="fb-num">06</span> 親自在 GitHub 設定 Pages 發布</h4><p class="fb-purpose">告訴 GitHub 要從哪個分支、哪個資料夾提供公開網站。</p><ol>
+<li>回到你的儲存庫，點上方 <strong>Settings（設定）</strong>。這是儲存庫的 Settings，不是個人帳號設定。</li>
+<li>在左側選單找到 <strong>Pages</strong>（通常在 Code, planning, and automation 區域）。</li>
+<li>找到 <strong>Build and deployment（建置與部署）</strong>，在 Source（來源）下拉選單選 <strong>Deploy from a branch</strong>。</li>
+<li>在 Branch（分支）欄位，選擇 <strong>main</strong>；右側資料夾選 <strong>/docs</strong>（前提是第 3 步已核對這個資料夾）。</li>
+<li>點擊 <strong>Save（儲存）</strong>，讓 GitHub 開始部署。若已儲存且按鈕呈灰色，不必重複操作。</li>
+</ol><div class="gh-settings"><p><strong>Build and deployment</strong></p><dl><dt>Source</dt><dd>Deploy from a branch</dd><dt>Branch</dt><dd>main</dd><dt>Folder</dt><dd>/docs</dd></dl><p class="gh-settings-note">只有完成的純靜態網站直接放在根目錄，且具備可執行的 index.html 和全部資源時，才可以改選 /(root)。有 Vite 原始碼不代表能直接發布根目錄。</p></div>
+<div class="fb-check"><strong>完成確認</strong>：Pages 顯示已設定從 main 分支的 /docs 發布。這時可能還沒有網址，先去 Actions 等待部署。</div></section>
+
+<section class="fb-step" id="publish-status"><h4><span class="fb-num">07</span> 檢查部署狀態與取得公開網址</h4><ol>
+<li>點儲存庫上方 <strong>Actions</strong> 頁籤，找到 <strong>pages build and deployment</strong> 工作流程。這是 GitHub Pages 自動執行的內建流程，不必自行撰寫。</li>
+<li>等待最新一次部署完成：<span class="gh-success">✓ 綠色勾勾</span> 代表成功，<span class="gh-wait">● 黃色</span> 代表處理中，<span class="gh-error">✕ 叉叉</span> 代表失敗。首次發布可能需要數分鐘。</li>
+<li>若成功，回到 Settings → Pages，重新整理頁面。在 GitHub Pages 標題附近會看到 <strong>Your site is live at</strong> 與 <strong>Visit site（前往網站）</strong>。</li>
+<li>點 Visit site 開啟正式網站，複製瀏覽器網址列的公開網址；一般專案網址是 <code>https://你的帳號.github.io/儲存庫名稱/</code>。不要把 GitHub 儲存庫網址誤當成網站網址。</li>
+</ol><div class="gh-live"><strong>✓ Your site is live at</strong><div><code>https://username.github.io/portfolio-2027/</code></div><p>示意網址：請替換為你的 GitHub 帳號與儲存庫名稱。真正網址請以 Pages 顯示結果為準。</p></div>
+<div class="fb-check"><strong>完成確認</strong>：最新部署顯示成功，且能從 Visit site 打開自己的公開網站。</div></section>
+
+<section class="fb-step" id="publish-troubleshoot"><h4>找不到公開網址或部署失敗？</h4><p>先到 Actions → 點最新失敗的 pages build and deployment → 點帶叉叉的 build 或 deploy 工作 → 展開錯誤步驟，找 Error 的具體內容。</p><dl class="fb-trouble">
+<dt>Missing docs folder / No such file or directory ... /github/workspace/docs</dt><dd>選了 main /docs，但實際分支沒有 docs 資料夾。回第 3 步核對；沒有就建置並上傳 docs（第 4–5 步），確認 GitHub 顯示 docs/index.html 後再等待新部署。不要只在 GitHub 建空的 docs 資料夾。</dd>
+<dt>404 / 找不到 index.html</dt><dd>檢查 Pages 分支與資料夾選項是否一致；若選 /docs，首頁必須位於 docs 最外層，檔名確實為小寫 index.html。不要有 docs/dist 或 docs/docs 的多餘層級。</dd>
+<dt>部署成功，但網站顯示白畫面或圖片缺失</dt><dd>確認是建置產物而非原始碼。按 F12 開啟瀏覽器開發者工具，查看 Console 或 Network 是否有資源 404；使用提示詞 E 附上錯誤與正式網址，檢查 Vite base 及資源相對路徑，重新建置後上傳。</dd>
+<dt>Google 登入失敗或許願星無法同步</dt><dd>回 Firebase Authentication → Settings → Authorized domains，確認加入自己的 username.github.io（不包含路徑）；再檢查 Firebase 設定與安全規則，使用提示詞 E 重測。不要修改規則為完全開放。</dd>
+<dt>已推送更新，但網址仍是舊內容</dt><dd>確認推送到原本 Pages 所使用的分支、docs 是否同步為最新建置結果，以及 Actions 最新一次部署有無成功；等待完成後重新整理或以無痕視窗查看。</dd>
+</dl><div class="fb-warning"><strong>仍失敗時：</strong>記錄錯誤訊息、GitHub Code 的資料夾結構，以及 Settings → Pages 畫面。將這些資訊與提示詞 E 一起貼給 AI；不要一直重試而不修正原因。</div></section>
+
+<section class="fb-step" id="publish-verify"><h4><span class="fb-num">08</span> 正式網站驗收與後續更新</h4><ol>
+<li>在無痕視窗打開公開網址，確認不用登入 GitHub 或 AI Studio 也能瀏覽首頁。</li>
+<li>用電腦和手機檢查圖片、導覽、深色模式及跨年互動功能。</li>
+<li>在正式網址測試 Google 登入、許願星寫入、重新整理後保留、跨裝置同步及權限（依 Firebase 第 8 步驗收）。</li>
+<li>後續修改網站時，回原 AI Studio 專案使用下面的 <a href="#update">提示詞 O</a>，重新建置 docs 並同步到<strong>同一個</strong> GitHub 儲存庫及發布分支。若同步不到建置檔案，以第 5 步上傳完整新產物。</li>
+<li>查看 Actions 成功後，重新整理原本的公開網址。無需每次重新建立儲存庫或修改 Pages 來源。</li>
+</ol><div class="fb-check"><strong>完成確認</strong>：公開網址可由其他人開啟，並且正式網站所有原功能與 Firebase 測試通過，即可分享網址、參加作品投票。</div></section></div>
+<p class="fb-sources"><strong>官方參考：</strong><a href="https://ai.google.dev/gemini-api/docs/aistudio-build-mode" target="_blank" rel="noopener">AI Studio GitHub 同步</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site" target="_blank" rel="noopener">GitHub Pages 網站建立</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site" target="_blank" rel="noopener">發布來源設定</a> · <a href="https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/troubleshooting-jekyll-build-errors-for-github-pages-sites" target="_blank" rel="noopener">部署失敗排查</a> · <a href="https://vite.dev/guide/build" target="_blank" rel="noopener">Vite 正式建置</a></p></div><section class="prompt" id="update" data-search="提示詞 O｜發布後更新與驗收 之後更新同一個網站時，重新整理建置輸出，不需要建立新的儲存庫。"><details open><summary class="prompt-head"><div><h3>提示詞 O｜發布後更新與驗收</h3><p>之後更新同一個網站時，重新整理建置輸出，不需要建立新的儲存庫。</p><p class="prompt-meta">簡報 81 頁</p></div></summary><div class="prompt-content"><div class="prompt-label">完整提示詞</div><pre class="prompt-code" id="code-update">請延續目前的網站，保留所有個人資料、導覽、深色模式、跨年功能和 Firebase 串接。
+確認電腦及手機寬度 390px 都可正常操作。
+請重新執行正式建置，將最新的靜態網站完整整理到 docs/，確認 docs/index.html、docs/.nojekyll、所有資源與相對路徑正確，沒有私密金鑰、密碼、私人資料或僅本機可用的路徑。
+確認 docs/ 是實際可同步的專案檔案，且未被 .gitignore 排除。如果無法實際產生，請列出手動建置及上傳所需步驟；不要假裝完成。
+列出需要新增、替換及移除的舊建置檔案，避免新舊版本混用；保留 Firebase Web SDK 設定與原有安全規則。
+我將把更新推送至原本的 GitHub 儲存庫 main 分支；若同步未包含 docs/，我會手動上傳建置產物。
+請提供更新完成後的測試清單，不要建立新的儲存庫或改變發布網址，也不要聲稱已上線。</pre><div class="actions"><button type="button" class="copy" data-copy="update">複製完整 Prompt</button><label class="done"><input type="checkbox" data-done="update"> 完成檢查</label></div><div class="check"><strong>完成檢查：</strong>在原網址重新整理，看得到新功能；在無痕視窗與手機操作，確認公開瀏覽不需登入；確認雲端留言、登入與同步正常。</div></div></details></section></section></article></main><footer><strong>GDG on Campus STUST</strong><p><a href="https://web.gdg-stust.workers.dev/" target="_blank" rel="noopener">官方網站</a> · <a href="https://web.gdg-stust.workers.dev/vote" target="_blank" rel="noopener">作品評選 / 投票</a> · <a href="https://www.instagram.com/gdg.on.campus_stust/" target="_blank" rel="noopener">Instagram @gdg.on.campus_stust</a></p></footer><script>
 const qs=(s)=>document.querySelector(s),qsa=(s)=>[...document.querySelectorAll(s)];
 const key='gdg-workshop-2027-progress-v1';let state={};try{state=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
 const boxes=qsa('[data-done]');function update(){let n=boxes.filter(c=>c.checked).length;qs('#bar').style.width=(100*n/boxes.length)+'%';qs('#progressText').textContent='已完成 '+n+' / '+boxes.length+' 段';try{localStorage.setItem(key,JSON.stringify(state))}catch{}}
